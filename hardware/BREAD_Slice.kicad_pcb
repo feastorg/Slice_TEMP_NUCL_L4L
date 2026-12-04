@@ -4159,7 +4159,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22u 25V X5R"
+		(property "Value" "10u 25V X5R"
 			(at 0 -1.85 180)
 			(layer "B.Fab")
 			(uuid "5374ad76-ce7d-4044-bbd0-c689838e48fe")
