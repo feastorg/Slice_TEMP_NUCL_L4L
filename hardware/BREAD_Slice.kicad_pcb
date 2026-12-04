@@ -6477,7 +6477,7 @@
 	)
 	(gr_text "LED"
 		(locked yes)
-		(at 113.374465 177.403932 0)
+		(at 113.074465 179.553932 0)
 		(layer "F.SilkS")
 		(uuid "37836433-5ad0-483f-98ba-fe7a5e981f16")
 		(effects
