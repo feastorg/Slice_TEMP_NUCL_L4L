@@ -40,8 +40,8 @@ default. Cut one to isolate that line from the MCU.
 ## Status
 
 - Built: not yet built; a template, not meant to be built as it stands. The
-  silkscreen title reads "BREAD Slice / 4-layer-XL / SLC_TEMP-4LXL /
-  R3 04-2025".
+  silkscreen title reads "BREAD Slice / Template / SLC_TEMP-4LXL /
+  G3 r1 12-2026".
 - Tested: no bench records.
 - Known issues:
   [#2](https://github.com/feastorg/Slice_TEMP_NUCL_L4L/issues/2) (board
