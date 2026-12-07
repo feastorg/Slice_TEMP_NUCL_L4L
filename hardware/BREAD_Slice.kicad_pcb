@@ -2133,7 +2133,7 @@
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "40a4c841-5a26-404e-b169-7340d2b623cd")
-		(at 72.5745 135.4195)
+		(at 70.0705 135.4195)
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
 		(tags "net tie solder jumper bridged")
 		(property "Reference" "JP2"
@@ -3478,7 +3478,7 @@
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "bddf3726-6701-47c8-b3ef-5e1159d670ba")
-		(at 72.5745 132.8795)
+		(at 70.0695 132.8795)
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
 		(tags "net tie solder jumper bridged")
 		(property "Reference" "JP1"
@@ -6707,28 +6707,12 @@
 		(uuid "1d4ba601-a4e3-4630-b1db-37b97cb1db01")
 	)
 	(segment
-		(start 69.4195 132.8795)
-		(end 71.9245 132.8795)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/I2C_CLK")
-		(uuid "426b77f2-eacf-4310-abe4-c07509cb41f4")
-	)
-	(segment
 		(start 61.1745 127.1735)
 		(end 69.4205 135.4195)
 		(width 0.25)
 		(layer "F.Cu")
 		(net "/I2C_DAT")
 		(uuid "382616ac-1c3e-4f5f-9603-6339e18c2771")
-	)
-	(segment
-		(start 69.4205 135.4195)
-		(end 71.9245 135.4195)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/I2C_DAT")
-		(uuid "67cdb8de-fba4-45f3-9c18-c4b7cc766dc1")
 	)
 	(segment
 		(start 61.1745 132.2535)
@@ -7246,7 +7230,7 @@
 		(uuid "79ed7af9-b072-4773-94c1-e835ad7c65c7")
 	)
 	(segment
-		(start 73.2245 135.4195)
+		(start 70.720465 135.419932)
 		(end 76.8565 135.4195)
 		(width 0.25)
 		(layer "F.Cu")
@@ -7574,7 +7558,7 @@
 		(uuid "5ee2346a-b3d5-48e3-a6ab-d7ca79c851f3")
 	)
 	(segment
-		(start 73.2245 132.8795)
+		(start 70.719465 132.879932)
 		(end 76.8565 132.8795)
 		(width 0.25)
 		(layer "F.Cu")
