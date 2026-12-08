@@ -2092,7 +2092,7 @@
 		(path "/1ce2475b-dc79-4c3e-aae4-a9f4b15232d5")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_text user "Heat Sink"
 			(at 0 -6.7 0)
@@ -2747,6 +2747,17 @@
 			(uuid "0c275a4c-d85d-4fa7-8f6f-25e0daba9f45")
 		)
 		(embedded_fonts no)
+		(model "${KMLIB_LOCAL}/3dmodels/IC_SMD.3dshapes/WS2812B-4020.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "KMLib_Boards_Modules:MODULE_NUCLEO-L432KC"
 		(locked yes)
